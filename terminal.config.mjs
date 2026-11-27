@@ -8,12 +8,12 @@
  */
 export const terminalConfig = {
   site: {
-    ownerName: "Thanatos",
+    ownerName: "SchwarzaKatze",
     projectName: "terminal-bio",
-    githubUsername: "ThanatosXingYu",
-    githubProfileUrl: "https://github.com/ThanatosXingYu",
-    repositoryUrl: "https://github.com/ThanatosXingYu/terminal-bio",
-    homeDirectory: "/home/thanatos",
+    githubUsername: "SchwarzeKatze502",
+    githubProfileUrl: "https://github.com/SchwarzeKatze502",
+    repositoryUrl: "https://github.com/SchwarzeKatze502/terminal-bio",
+    homeDirectory: "/home/schwarzatze",
   },
 
   // "simple" returns "a visitor"; "location" adds geolocation.
@@ -48,7 +48,7 @@ export const terminalConfig = {
   },
 
   email: {
-    address: "574401159@qq.com",
+    address: "276431691@qq.com",
     // true asks the browser to open the system's default mail client.
     openClientOnCommand: true,
   },
@@ -57,14 +57,9 @@ export const terminalConfig = {
     intro: "Here is my education background!",
     entries: [
       {
-        degree: "M.Eng. in Cyberspace Security",
-        institution: "Tsinghua University",
-        period: "2021 - 2024",
-      },
-      {
         degree: "B.S. in Computer Science",
-        institution: "Harvard University",
-        period: "2017 - 2021",
+        institution: "University of Science and Technology of China",
+        period: "2023 - 2027",
       },
     ],
   },
@@ -72,7 +67,7 @@ export const terminalConfig = {
   help: {
     // Keep command names unchanged; edit their descriptions as needed.
     commandDescriptions: {
-      about: "about Thanatos",
+      about: "about SchwarzaKatze",
       clear: "clear the terminal",
       echo: "print out anything",
       education: "my education background",
@@ -116,24 +111,6 @@ export const terminalConfig = {
           "A PySide6 desktop API testing tool for iSecure Center with AK/SK signing, request debugging, and integrated API docs.",
         url: "https://github.com/ThanatosXingYu/Hikvision-iSecureFucker",
       },
-      {
-        title: "GuardCV",
-        description:
-          "A desktop blind-watermarking tool for embedding and recovering traceable text in PDF and image resumes.",
-        url: "https://github.com/ThanatosXingYu/GuardCV",
-      },
-      {
-        title: "astrbot_plugin_qqmanager",
-        description:
-          "An AstrBot QQ group-management plugin with moderation, join review, blacklists, risk controls, and a visual settings panel.",
-        url: "https://github.com/ThanatosXingYu/astrbot_plugin_qqmanager",
-      },
-      {
-        title: "iKun_Keyboard",
-        description:
-          "A configurable Python keyboard soundboard with custom key mappings, startup settings, and packaged releases.",
-        url: "https://github.com/ThanatosXingYu/iKun_Keyboard",
-      },
     ],
   },
 
@@ -143,7 +120,7 @@ export const terminalConfig = {
     links: [
       {
         title: "GitHub",
-        url: "https://github.com/ThanatosXingYu",
+        url: "https://github.com/SchwarzeKatze502",
       },
     ],
   },

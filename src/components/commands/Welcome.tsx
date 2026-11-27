@@ -15,31 +15,38 @@ const Welcome: React.FC = () => {
     <HeroContainer data-testid="welcome">
       <div className="info-section">
         <PreName>
-          {`
-  ________                      __
- /_  __/ /_  ____ _____  ____ _/ /_____  _____
-  / / / __ \\/ __ \`/ __ \\/ __ \`/ __/ __ \\/ ___/
- / / / / / / /_/ / / / / /_/ / /_/ /_/ (__  )
-/_/ /_/ /_/\\__,_/_/ /_/\\__,_/\\__/\\____/____/
+          {String.raw`
+   _____        __                                        __ __        __            
+  / ___/ _____ / /_  _      __ ____ _ _____ ____  ____ _ / //_/____ _ / /_ ____  ___ 
+  \__ \ / ___// __ \| | /| / // __ \`// ___//_  / / __ \`// ,<  / __ \`// __//_  / / _ \
+ ___/ // /__ / / / /| |/ |/ // /_/ // /     / /_/ /_/ // /| |/ /_/ // /_   / /_/  __/
+/____/ \___//_/ /_/ |__/|__/ \__,_//_/     /___/\__,_//_/ |_|\__,_/ \__/  /___/\___/ 
           `}
         </PreName>
         <PreWrapper>
           <PreNameMobile>
-            {`
- ________                  __
-/_  __/ /  ___ ____  ___ _/ /____  ___
- / / / _ \\/ _ \`/ _ \\/ _ \`/ __/ _ \\(_-<
-/_/ /_//_/\\_,_/_//_/\\_,_/\\__/\\___/___/
+            {String.raw`
+  ___      _                                 _  __       _            
+ / __| __ | |_ __ __ __ __ _  _ _  ___ __ _ | |/ / __ _ | |_  ___ ___ 
+ \__ \/ _|| ' \\ V  V // _\` || '_||_ // _\` || ' < / _\` ||  _||_ // -_)
+ |___/\__||_||_|\_/\_/ \__,_||_|  /__|\__,_||_|\_\\__,_| \__|/__|\___|                                                                      
           `}
           </PreNameMobile>
         </PreWrapper>
-        <div>
-          Welcome to {siteConfig.ownerName}' homepage. (Version{" "}
-          {siteConfig.version})
-        </div>
+        <div>Welcome to {siteConfig.ownerName}' homepage.</div>
+
         <Seperator>----</Seperator>
+
         <div>
-          This project's source code can be found in this project's{" "}
+          This project is a fork of{" "}
+          <Link
+            href={siteConfig.repositoryUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub repo
+          </Link>
+          . The source code can be found in this project's{" "}
           <Link
             href={siteConfig.repositoryUrl}
             target="_blank"
@@ -49,31 +56,41 @@ const Welcome: React.FC = () => {
           </Link>
           .
         </div>
+
         <Seperator>----</Seperator>
+
         <div>
           For a list of available commands, type `<Cmd>help</Cmd>`.
         </div>
       </div>
       <div className="illu-section">
         <PreImg>
-          {`
-                    'c.
-                 ,xNMM.
-               .OMMMMo
-               OMMM0,
-     .;loddo:' loolloddol;.
-   cKMMMMMMMMMMNWMMMMMMMMMM0:
- .KMMMMMMMMMMMMMMMMMMMMMMMWd.
- XMMMMMMMMMMMMMMMMMMMMMMMX.
-;MMMMMMMMMMMMMMMMMMMMMMMM:
-:MMMMMMMMMMMMMMMMMMMMMMMM:
-.MMMMMMMMMMMMMMMMMMMMMMMMX.
- kMMMMMMMMMMMMMMMMMMMMMMMMWd.
- .XMMMMMMMMMMMMMMMMMMMMMMMMMMk
-  .XMMMMMMMMMMMMMMMMMMMMMMMMK.
-    kMMMMMMMMMMMMMMMMMMMMMMd
-     ;KMMMMMMMWXXWMMMMMMMk.
-       .cooc,.    .,coo:.
+          {String.raw`
+                     @@
+                    @. .@
+                   @  @.@
+                  @   ...@
+                 @    ....
+                @   ....@@@
+               @ ....@.@@@@@     @@@@@@
+               @ ..@.@..@@.@...@.......@@@
+              @ .....@.......@@@..........@@@
+              ...@.@...............@.........@
+             @ .@...................@@........@
+             @@......................@@........@
+             ...@@@@@................@@@@.....@
+           @..@    @.@@................@@@....@
+         ....@     @@..@.........@@@@@@...@@@. @
+        ......     ....@@......@.       @..@@@
+       .... ..@        @......@ @...@   @...@
+      @.........@ @@.@........@    ....   @..@
+      ........................@     @    @...@
+       @........................@. .  .@.....@
+         @............@......................@
+           @...........     .................@
+             @@.......      ..................
+             @@@@@@....   ...............@@@
+           .@@@@@@@@@@@@@@@......@@@@@
          `}
         </PreImg>
       </div>
